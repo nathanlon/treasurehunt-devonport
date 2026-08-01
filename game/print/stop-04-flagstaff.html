@@ -1,0 +1,64 @@
+<!doctype html><html><head><meta charset='utf-8'><title>Stop 4</title><style>
+@page { size: A4 portrait; margin: 9mm; }
+* { box-sizing: border-box; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { margin:0; font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; color:#111; }
+.sheet { page-break-after: always; }
+.sheet:last-child { page-break-after: auto; }
+h1.title { font-size: 10.5pt; letter-spacing:.12em; text-transform:uppercase;
+  border-bottom:1.5px solid #111; padding-bottom:3mm; margin:0 0 5mm; font-weight:700;
+  display:flex; justify-content:space-between; align-items:baseline; gap:8mm; }
+h1.title small { font-weight:400; letter-spacing:.04em; text-transform:none; color:#555;
+  white-space:nowrap; font-size:8.5pt; }
+.note { font-size:8.5pt; color:#444; margin:0 0 4mm; line-height:1.4; }
+
+/* ---- cards ---- */
+.grid2 { display:grid; grid-template-columns:1fr 1fr; gap:4mm; }
+.card { border:1.2px dashed #999; border-radius:1.5mm; padding:4mm;
+  height:58mm; display:flex; flex-direction:column; justify-content:center; align-items:center;
+  text-align:center; overflow:hidden; }
+.card .who { position:absolute; }
+.tag { font-size:7.5pt; letter-spacing:.12em; text-transform:uppercase; color:#777;
+  align-self:flex-start; margin-bottom:auto; }
+.big { font-size:30pt; font-weight:700; letter-spacing:.22em; font-family:Georgia,serif; }
+.huge { font-size:52pt; font-weight:700; font-family:Georgia,serif; letter-spacing:.04em; }
+.mid { font-size:15pt; font-weight:700; letter-spacing:.05em; }
+.sub { font-size:8.5pt; color:#555; margin-top:2mm; }
+
+/* fold-over strip: front | back, mountain-fold down the middle */
+.strip { display:grid; grid-template-columns:1fr 1fr; height:56mm; margin-bottom:4mm;
+  border:1.2px dashed #999; border-radius:1.5mm; position:relative; }
+.strip > div { display:flex; flex-direction:column; justify-content:center; align-items:center;
+  text-align:center; padding:3mm; }
+.strip .back { border-left:1.2px dotted #c00; background:#fafafa; }
+.strip .tag { position:absolute; top:2.5mm; left:3.5mm; margin:0; }
+.foldnote { position:absolute; left:50%; top:1mm; transform:translateX(-50%);
+  font-size:6pt; color:#c00; letter-spacing:.1em; }
+
+/* dad cards */
+.dad { border:1.2px dashed #999; border-radius:1.5mm; padding:4mm 5mm; margin-bottom:3.5mm;
+  min-height:34mm; display:flex; flex-direction:column; justify-content:center; }
+.dad .name { font-size:8pt; letter-spacing:.16em; text-transform:uppercase; color:#777; margin-bottom:1.5mm; }
+.dad .body { font-size:11.5pt; line-height:1.45; }
+.dad .body b { font-size:13pt; }
+
+.scrap { font-family:Georgia,serif; font-weight:700; letter-spacing:.26em; white-space:nowrap; }
+.aged { background:#fbf7ec; }
+</style></head><body><section class="sheet"><h1 class="title">Stop 4 · Flagstaff — signal flags for the kids<small>8 cards · no letters on these</small></h1><p class="note">Laminate or they will be pulp. Samaria and Eliya deliberately hold the SAME flag (Echo) — that argument is the best moment in the puzzle.</p><div class="grid2"><div class="card "><div class="tag">Samaria Rose</div><svg width="46mm" height="30.7mm" viewBox="0 0 120 80"><rect width="120" height="40.0" fill="#0057b8"/><rect y="40.0" width="120" height="40.0" fill="#d00"/><rect x="0" y="0" width="120" height="80" fill="none" stroke="#111" stroke-width="2"/></svg><div style="margin-top:auto"></div></div><div class="card "><div class="tag">Galileo</div><svg width="46mm" height="30.7mm" viewBox="0 0 120 80"><rect width="60.0" height="40.0" fill="#f5c400"/><rect x="60.0" width="60.0" height="40.0" fill="#111"/><rect y="40.0" width="60.0" height="40.0" fill="#111"/><rect x="60.0" y="40.0" width="60.0" height="40.0" fill="#f5c400"/><rect x="0" y="0" width="120" height="80" fill="none" stroke="#111" stroke-width="2"/></svg><div style="margin-top:auto"></div></div><div class="card "><div class="tag">Josh</div><svg width="46mm" height="30.7mm" viewBox="0 0 120 80"><rect width="120" height="80" fill="#f5c400"/><circle cx="60.0" cy="40.0" r="22" fill="#111"/><rect x="0" y="0" width="120" height="80" fill="none" stroke="#111" stroke-width="2"/></svg><div style="margin-top:auto"></div></div><div class="card "><div class="tag">Liam</div><svg width="46mm" height="30.7mm" viewBox="0 0 120 80"><clipPath id="sw"><polygon points="0,0 120,0 86.39999999999999,40.0 120,80 0,80"/></clipPath><g clip-path="url(#sw)"><rect width="60.0" height="80" fill="#fff"/><rect x="60.0" width="60.0" height="80" fill="#0057b8"/></g><polygon points="0,0 120,0 86.39999999999999,40.0 120,80 0,80" fill="none" stroke="#111" stroke-width="2"/></svg><div style="margin-top:auto"></div></div><div class="card "><div class="tag">Arjun</div><svg width="46mm" height="30.7mm" viewBox="0 0 120 80"><clipPath id="sw"><polygon points="0,0 120,0 86.39999999999999,40.0 120,80 0,80"/></clipPath><g clip-path="url(#sw)"><rect width="120" height="80" fill="#d00"/></g><polygon points="0,0 120,0 86.39999999999999,40.0 120,80 0,80" fill="none" stroke="#111" stroke-width="2"/></svg><div style="margin-top:auto"></div></div><div class="card "><div class="tag">Eliya</div><svg width="46mm" height="30.7mm" viewBox="0 0 120 80"><rect width="120" height="40.0" fill="#0057b8"/><rect y="40.0" width="120" height="40.0" fill="#d00"/><rect x="0" y="0" width="120" height="80" fill="none" stroke="#111" stroke-width="2"/></svg><div style="margin-top:auto"></div></div><div class="card "><div class="tag">Jasmine</div><svg width="46mm" height="30.7mm" viewBox="0 0 120 80"><rect width="40.0" height="80" fill="#d00"/><rect x="40.0" width="40.0" height="80" fill="#fff"/><rect x="80.0" width="40.0" height="80" fill="#0057b8"/><rect x="0" y="0" width="120" height="80" fill="none" stroke="#111" stroke-width="2"/></svg><div style="margin-top:auto"></div></div><div class="card "><div class="tag">Tobi</div><svg width="46mm" height="30.7mm" viewBox="0 0 120 80"><rect width="60.0" height="80" fill="#fff"/><rect x="60.0" width="60.0" height="80" fill="#d00"/><rect x="0" y="0" width="120" height="80" fill="none" stroke="#111" stroke-width="2"/></svg><div style="margin-top:auto"></div></div></div></section><section class="sheet"><h1 class="title">Stop 4 · Flagstaff — the hidden paper<small>PRINT TWICE — one to plant, one spare in your pocket</small></h1><p class="note">Scorch the edges over a candle. Clip it to the halyard under the flag so a dad has to lower it.</p><div style="border:2px solid #111;padding:9mm;background:#fbf7ec;font-family:Georgia,serif">
+<div style="text-align:center;font-size:13pt;letter-spacing:.1em;font-weight:700;margin-bottom:6mm">
+HARBOURMASTER'S STANDING ORDER<br><span style="font-size:9pt;letter-spacing:.2em">HOIST AS FOLLOWS</span></div>
+<ol style="font-size:14pt;line-height:2.0;margin:0 0 6mm 8mm">
+<li>Blue above, red below</li><li>Yellow and black squares</li><li>Yellow, with a black ball</li>
+<li style="color:#7a6a4f"><i>[ scorched — four triangles, black, yellow, blue, red ]</i></li>
+<li>White and blue, forked tail</li><li>All red, forked tail</li><li>Blue above, red below</li>
+<li>Three upright stripes: red, white, blue</li><li>White, then red</li></ol>
+<p style="font-size:11.5pt;line-height:1.6;margin:0 0 4mm">The fourth flag is not in any child's hand.
+It is folded in this paper, and it takes the place where nobody stands.</p>
+<p style="font-size:11.5pt;line-height:1.6;margin:0 0 4mm">Nine flags spell a lady's name. Walk east along
+the water until you find her house. She wears her number beside her door.</p>
+<p style="font-size:11.5pt;line-height:1.6;margin:0 0 4mm">You will know her: she is American-built,
+she has thirty-two rooms, and she has already burned once.</p>
+<p style="font-size:11.5pt;line-height:1.6;margin:0">Her sweets are not in her garden. Cross the road to
+the sea side, and look UP into the tree that leans out over the water.</p></div>
+<div style="margin-top:7mm;text-align:center"><div style="font-size:8pt;letter-spacing:.14em;color:#777;
+text-transform:uppercase;margin-bottom:3mm">Cut out and fold inside the order — the ninth flag (Zulu)</div>
+<svg width="46mm" height="30.7mm" viewBox="0 0 120 80"><polygon points="0,0 120,0 60.0,40.0" fill="#111"/><polygon points="120,0 120,80 60.0,40.0" fill="#f5c400"/><polygon points="0,80 120,80 60.0,40.0" fill="#0057b8"/><polygon points="0,0 0,80 60.0,40.0" fill="#d00"/><rect x="0" y="0" width="120" height="80" fill="none" stroke="#111" stroke-width="2"/></svg></div></section><section class="sheet"><h1 class="title">Stop 4 · Flagstaff — dad signal book<small>5 cards</small></h1><p class="note">Answer: ELIZABETH. Anand holds the Zulu entry, so the paper's mystery flag is useless until someone finds him.</p><div class="dad"><div class="name">Nathan — SIGNAL BOOK, page 1</div><div class="body">Blue above, red below &nbsp;=&nbsp; <b>E</b><br>Yellow and black squares &nbsp;=&nbsp; <b>L</b></div></div><div class="dad"><div class="name">Anand — SIGNAL BOOK, page 2</div><div class="body">Yellow with a black ball &nbsp;=&nbsp; <b>I</b><br>Four triangles &nbsp;=&nbsp; <b>Z</b></div></div><div class="dad"><div class="name">Ja — SIGNAL BOOK, page 3</div><div class="body">White and blue, forked tail &nbsp;=&nbsp; <b>A</b><br>All red, forked tail &nbsp;=&nbsp; <b>B</b></div></div><div class="dad"><div class="name">John — SIGNAL BOOK, page 4</div><div class="body">Red, white, blue upright stripes &nbsp;=&nbsp; <b>T</b></div></div><div class="dad"><div class="name">Jordan — SIGNAL BOOK, page 5</div><div class="body">White, then red &nbsp;=&nbsp; <b>H</b></div></div></section></body></html>

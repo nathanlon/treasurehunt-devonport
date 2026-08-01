@@ -1,0 +1,5 @@
+.DS_Store
+.idea/
+
+# Quick Look thumbnails generated when checking PDF layout
+game/print/*.pdf.png

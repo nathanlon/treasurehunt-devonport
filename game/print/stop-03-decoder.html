@@ -1,0 +1,83 @@
+<!doctype html><html><head><meta charset='utf-8'><title>Stop 3 decoder</title><style>
+@page { size: A4 portrait; margin: 9mm; }
+* { box-sizing: border-box; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { margin:0; font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; color:#111; }
+.sheet { page-break-after: always; }
+.sheet:last-child { page-break-after: auto; }
+h1.title { font-size: 10.5pt; letter-spacing:.12em; text-transform:uppercase;
+  border-bottom:1.5px solid #111; padding-bottom:3mm; margin:0 0 5mm; font-weight:700;
+  display:flex; justify-content:space-between; align-items:baseline; gap:8mm; }
+h1.title small { font-weight:400; letter-spacing:.04em; text-transform:none; color:#555;
+  white-space:nowrap; font-size:8.5pt; }
+.note { font-size:8.5pt; color:#444; margin:0 0 4mm; line-height:1.4; }
+
+/* ---- cards ---- */
+.grid2 { display:grid; grid-template-columns:1fr 1fr; gap:4mm; }
+.card { border:1.2px dashed #999; border-radius:1.5mm; padding:4mm;
+  height:58mm; display:flex; flex-direction:column; justify-content:center; align-items:center;
+  text-align:center; overflow:hidden; }
+.card .who { position:absolute; }
+.tag { font-size:7.5pt; letter-spacing:.12em; text-transform:uppercase; color:#777;
+  align-self:flex-start; margin-bottom:auto; }
+.big { font-size:30pt; font-weight:700; letter-spacing:.22em; font-family:Georgia,serif; }
+.huge { font-size:52pt; font-weight:700; font-family:Georgia,serif; letter-spacing:.04em; }
+.mid { font-size:15pt; font-weight:700; letter-spacing:.05em; }
+.sub { font-size:8.5pt; color:#555; margin-top:2mm; }
+
+/* fold-over strip: front | back, mountain-fold down the middle */
+.strip { display:grid; grid-template-columns:1fr 1fr; height:56mm; margin-bottom:4mm;
+  border:1.2px dashed #999; border-radius:1.5mm; position:relative; }
+.strip > div { display:flex; flex-direction:column; justify-content:center; align-items:center;
+  text-align:center; padding:3mm; }
+.strip .back { border-left:1.2px dotted #c00; background:#fafafa; }
+.strip .tag { position:absolute; top:2.5mm; left:3.5mm; margin:0; }
+.foldnote { position:absolute; left:50%; top:1mm; transform:translateX(-50%);
+  font-size:6pt; color:#c00; letter-spacing:.1em; }
+
+/* dad cards */
+.dad { border:1.2px dashed #999; border-radius:1.5mm; padding:4mm 5mm; margin-bottom:3.5mm;
+  min-height:34mm; display:flex; flex-direction:column; justify-content:center; }
+.dad .name { font-size:8pt; letter-spacing:.16em; text-transform:uppercase; color:#777; margin-bottom:1.5mm; }
+.dad .body { font-size:11.5pt; line-height:1.45; }
+.dad .body b { font-size:13pt; }
+
+.scrap { font-family:Georgia,serif; font-weight:700; letter-spacing:.26em; white-space:nowrap; }
+.aged { background:#fbf7ec; }
+</style></head><body>
+<style>
+table.dec { border-collapse:collapse; margin:0 0 7mm; width:100%; table-layout:fixed; }
+table.dec th { width:34mm; font-size:7.5pt; letter-spacing:.1em; color:#666; text-align:right;
+  padding-right:3mm; font-weight:600; text-transform:uppercase; }
+table.dec td { border:1px solid #bbb; text-align:center; height:var(--cell);
+  font-family:Georgia,serif; font-weight:700; }
+table.dec td.c { font-size:15pt; background:#fbf7ec; }
+table.dec td.p { font-size:15pt; background:#eef4ef; color:#0a5c2e; }
+.pocket { border:1.2px dashed #999; border-radius:1.5mm; padding:3.5mm 4mm; margin-bottom:3.5mm; }
+.pocket .ph { font-size:8pt; font-weight:700; letter-spacing:.1em; text-transform:uppercase;
+  margin-bottom:2mm; color:#111; }
+.pocket table.dec { margin:0; }
+.pocket table.dec th { width:22mm; font-size:5.5pt; padding-right:1.5mm; }
+.pocket table.dec td { font-size:9pt; }
+.azstrip { display:grid; grid-template-columns:repeat(13,1fr); gap:1.5mm; margin-bottom:4mm; }
+.azstrip div { border:1px solid #bbb; text-align:center; padding:3mm 0; font-family:Georgia,serif;
+  font-size:18pt; font-weight:700; background:#fff; }
+.warn { border:2px solid #c00; background:#fff5f5; padding:4mm 5mm; margin:0 0 6mm;
+  font-size:10pt; line-height:1.5; color:#111; }
+.warn b { color:#c00; }
+.worked { font-family:Georgia,serif; font-size:15pt; letter-spacing:.06em; line-height:2.1; }
+.worked span { color:#0a5c2e; font-weight:700; }
+</style><section class="sheet"><h1 class="title">Stop 3 · Esplanade Hotel — the decoder<small>shift back 3 · hand out AFTER the count</small></h1><p class="note">Top row: what is printed on the scrap. Bottom row: what it really says. Note the wrap-around — A becomes X, B becomes Y, C becomes Z.</p><div class="warn"><b>DO NOT HAND THIS OUT AT THE START.</b> The whole first move of the puzzle is the Bell Boys — Josh and Galileo — counting the hotel&rsquo;s floors to discover the number is <b>3</b>. Give them this sheet the moment they call it out. It should feel like the reward for getting the number, not a shortcut past it.</div><table class="dec" style="--cell:13.0mm"><tr class="rowlab"><th>THE SCRAP SAYS</th><td class="c">A</td><td class="c">B</td><td class="c">C</td><td class="c">D</td><td class="c">E</td><td class="c">F</td><td class="c">G</td><td class="c">H</td><td class="c">I</td><td class="c">J</td><td class="c">K</td><td class="c">L</td><td class="c">M</td></tr><tr class="rowlab2"><th>IT REALLY MEANS</th><td class="p">X</td><td class="p">Y</td><td class="p">Z</td><td class="p">A</td><td class="p">B</td><td class="p">C</td><td class="p">D</td><td class="p">E</td><td class="p">F</td><td class="p">G</td><td class="p">H</td><td class="p">I</td><td class="p">J</td></tr></table><table class="dec" style="--cell:13.0mm"><tr class="rowlab"><th>THE SCRAP SAYS</th><td class="c">N</td><td class="c">O</td><td class="c">P</td><td class="c">Q</td><td class="c">R</td><td class="c">S</td><td class="c">T</td><td class="c">U</td><td class="c">V</td><td class="c">W</td><td class="c">X</td><td class="c">Y</td><td class="c">Z</td></tr><tr class="rowlab2"><th>IT REALLY MEANS</th><td class="p">K</td><td class="p">L</td><td class="p">M</td><td class="p">N</td><td class="p">O</td><td class="p">P</td><td class="p">Q</td><td class="p">R</td><td class="p">S</td><td class="p">T</td><td class="p">U</td><td class="p">V</td><td class="p">W</td></tr></table><div class="worked">
+Samaria&rsquo;s scrap says &nbsp;<b>O R R N</b><br>
+O back three &rarr; N &rarr; M &rarr; <span>L</span> &nbsp;&nbsp;
+R back three &rarr; Q &rarr; P &rarr; <span>O</span><br>
+R back three &rarr; Q &rarr; P &rarr; <span>O</span> &nbsp;&nbsp;
+N back three &rarr; M &rarr; L &rarr; <span>K</span><br>
+&rarr; &nbsp;<span style="font-size:22pt">L O O K</span>
+</div></section><section class="sheet"><h1 class="title">Stop 3 · Esplanade Hotel — pocket decoders<small>cut out · 4 copies</small></h1><p class="note">Eight kids cannot share one sheet on a windy waterfront. Cut these up so three or four can work at once.</p><div class="pocket"><div class="ph">WALK EVERY LETTER BACK THREE &nbsp;·&nbsp; ESPLANADE HOTEL, ROOM 8</div><table class="dec" style="--cell:6.5mm"><tr class="rowlab"><th>THE SCRAP SAYS</th><td class="c">A</td><td class="c">B</td><td class="c">C</td><td class="c">D</td><td class="c">E</td><td class="c">F</td><td class="c">G</td><td class="c">H</td><td class="c">I</td><td class="c">J</td><td class="c">K</td><td class="c">L</td><td class="c">M</td></tr><tr class="rowlab2"><th>IT REALLY MEANS</th><td class="p">X</td><td class="p">Y</td><td class="p">Z</td><td class="p">A</td><td class="p">B</td><td class="p">C</td><td class="p">D</td><td class="p">E</td><td class="p">F</td><td class="p">G</td><td class="p">H</td><td class="p">I</td><td class="p">J</td></tr></table><table class="dec" style="--cell:6.5mm"><tr class="rowlab"><th>THE SCRAP SAYS</th><td class="c">N</td><td class="c">O</td><td class="c">P</td><td class="c">Q</td><td class="c">R</td><td class="c">S</td><td class="c">T</td><td class="c">U</td><td class="c">V</td><td class="c">W</td><td class="c">X</td><td class="c">Y</td><td class="c">Z</td></tr><tr class="rowlab2"><th>IT REALLY MEANS</th><td class="p">K</td><td class="p">L</td><td class="p">M</td><td class="p">N</td><td class="p">O</td><td class="p">P</td><td class="p">Q</td><td class="p">R</td><td class="p">S</td><td class="p">T</td><td class="p">U</td><td class="p">V</td><td class="p">W</td></tr></table></div><div class="pocket"><div class="ph">WALK EVERY LETTER BACK THREE &nbsp;·&nbsp; ESPLANADE HOTEL, ROOM 8</div><table class="dec" style="--cell:6.5mm"><tr class="rowlab"><th>THE SCRAP SAYS</th><td class="c">A</td><td class="c">B</td><td class="c">C</td><td class="c">D</td><td class="c">E</td><td class="c">F</td><td class="c">G</td><td class="c">H</td><td class="c">I</td><td class="c">J</td><td class="c">K</td><td class="c">L</td><td class="c">M</td></tr><tr class="rowlab2"><th>IT REALLY MEANS</th><td class="p">X</td><td class="p">Y</td><td class="p">Z</td><td class="p">A</td><td class="p">B</td><td class="p">C</td><td class="p">D</td><td class="p">E</td><td class="p">F</td><td class="p">G</td><td class="p">H</td><td class="p">I</td><td class="p">J</td></tr></table><table class="dec" style="--cell:6.5mm"><tr class="rowlab"><th>THE SCRAP SAYS</th><td class="c">N</td><td class="c">O</td><td class="c">P</td><td class="c">Q</td><td class="c">R</td><td class="c">S</td><td class="c">T</td><td class="c">U</td><td class="c">V</td><td class="c">W</td><td class="c">X</td><td class="c">Y</td><td class="c">Z</td></tr><tr class="rowlab2"><th>IT REALLY MEANS</th><td class="p">K</td><td class="p">L</td><td class="p">M</td><td class="p">N</td><td class="p">O</td><td class="p">P</td><td class="p">Q</td><td class="p">R</td><td class="p">S</td><td class="p">T</td><td class="p">U</td><td class="p">V</td><td class="p">W</td></tr></table></div><div class="pocket"><div class="ph">WALK EVERY LETTER BACK THREE &nbsp;·&nbsp; ESPLANADE HOTEL, ROOM 8</div><table class="dec" style="--cell:6.5mm"><tr class="rowlab"><th>THE SCRAP SAYS</th><td class="c">A</td><td class="c">B</td><td class="c">C</td><td class="c">D</td><td class="c">E</td><td class="c">F</td><td class="c">G</td><td class="c">H</td><td class="c">I</td><td class="c">J</td><td class="c">K</td><td class="c">L</td><td class="c">M</td></tr><tr class="rowlab2"><th>IT REALLY MEANS</th><td class="p">X</td><td class="p">Y</td><td class="p">Z</td><td class="p">A</td><td class="p">B</td><td class="p">C</td><td class="p">D</td><td class="p">E</td><td class="p">F</td><td class="p">G</td><td class="p">H</td><td class="p">I</td><td class="p">J</td></tr></table><table class="dec" style="--cell:6.5mm"><tr class="rowlab"><th>THE SCRAP SAYS</th><td class="c">N</td><td class="c">O</td><td class="c">P</td><td class="c">Q</td><td class="c">R</td><td class="c">S</td><td class="c">T</td><td class="c">U</td><td class="c">V</td><td class="c">W</td><td class="c">X</td><td class="c">Y</td><td class="c">Z</td></tr><tr class="rowlab2"><th>IT REALLY MEANS</th><td class="p">K</td><td class="p">L</td><td class="p">M</td><td class="p">N</td><td class="p">O</td><td class="p">P</td><td class="p">Q</td><td class="p">R</td><td class="p">S</td><td class="p">T</td><td class="p">U</td><td class="p">V</td><td class="p">W</td></tr></table></div><div class="pocket"><div class="ph">WALK EVERY LETTER BACK THREE &nbsp;·&nbsp; ESPLANADE HOTEL, ROOM 8</div><table class="dec" style="--cell:6.5mm"><tr class="rowlab"><th>THE SCRAP SAYS</th><td class="c">A</td><td class="c">B</td><td class="c">C</td><td class="c">D</td><td class="c">E</td><td class="c">F</td><td class="c">G</td><td class="c">H</td><td class="c">I</td><td class="c">J</td><td class="c">K</td><td class="c">L</td><td class="c">M</td></tr><tr class="rowlab2"><th>IT REALLY MEANS</th><td class="p">X</td><td class="p">Y</td><td class="p">Z</td><td class="p">A</td><td class="p">B</td><td class="p">C</td><td class="p">D</td><td class="p">E</td><td class="p">F</td><td class="p">G</td><td class="p">H</td><td class="p">I</td><td class="p">J</td></tr></table><table class="dec" style="--cell:6.5mm"><tr class="rowlab"><th>THE SCRAP SAYS</th><td class="c">N</td><td class="c">O</td><td class="c">P</td><td class="c">Q</td><td class="c">R</td><td class="c">S</td><td class="c">T</td><td class="c">U</td><td class="c">V</td><td class="c">W</td><td class="c">X</td><td class="c">Y</td><td class="c">Z</td></tr><tr class="rowlab2"><th>IT REALLY MEANS</th><td class="p">K</td><td class="p">L</td><td class="p">M</td><td class="p">N</td><td class="p">O</td><td class="p">P</td><td class="p">Q</td><td class="p">R</td><td class="p">S</td><td class="p">T</td><td class="p">U</td><td class="p">V</td><td class="p">W</td></tr></table></div></section><section class="sheet"><h1 class="title">Stop 3 · Esplanade Hotel — plain alphabet<small>for counting back by hand</small></h1><p class="note">Josh, Galileo and Tobi will find hopping backwards along this easier than reading a two-row table.</p><div class="azstrip"><div>A</div><div>B</div><div>C</div><div>D</div><div>E</div><div>F</div><div>G</div><div>H</div><div>I</div><div>J</div><div>K</div><div>L</div><div>M</div></div><div class="azstrip"><div>N</div><div>O</div><div>P</div><div>Q</div><div>R</div><div>S</div><div>T</div><div>U</div><div>V</div><div>W</div><div>X</div><div>Y</div><div>Z</div></div><p class="note" style="font-size:10pt;margin-top:5mm">For anyone who&rsquo;d rather count it out themselves than look it up — find your letter, then hop <b>three to the left</b>. If you fall off the front, carry on from Z.</p><div class="worked">
+Samaria&rsquo;s scrap says &nbsp;<b>O R R N</b><br>
+O back three &rarr; N &rarr; M &rarr; <span>L</span> &nbsp;&nbsp;
+R back three &rarr; Q &rarr; P &rarr; <span>O</span><br>
+R back three &rarr; Q &rarr; P &rarr; <span>O</span> &nbsp;&nbsp;
+N back three &rarr; M &rarr; L &rarr; <span>K</span><br>
+&rarr; &nbsp;<span style="font-size:22pt">L O O K</span>
+</div></section></body></html>
